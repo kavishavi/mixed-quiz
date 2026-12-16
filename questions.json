@@ -384,6 +384,160 @@
           "id": "mixed-2026-12-20-6"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "questions": [
+        {
+          "category": "Easy · Science",
+          "question": "Which metal has the chemical symbol Au?",
+          "option_1": "Tin",
+          "option_2": "Gold",
+          "option_3": "Lead",
+          "option_4": "Copper",
+          "correct_answer": "2",
+          "note": "Au is the chemical symbol for gold.",
+          "source": "https://www.britannica.com/science/gold-chemical-element",
+          "id": "mixed-2026-12-21-1"
+        },
+        {
+          "category": "Easy · Games",
+          "question": "In chess, which piece is under attack when a player is in check?",
+          "option_1": "Rook",
+          "option_2": "Bishop",
+          "option_3": "Knight",
+          "option_4": "King",
+          "correct_answer": "4",
+          "note": "A player is in check when their king is under attack.",
+          "source": "https://www.britannica.com/topic/chess",
+          "id": "mixed-2026-12-21-2"
+        },
+        {
+          "category": "Medium · Art",
+          "question": "Frida Kahlo was born in which country?",
+          "option_1": "Mexico",
+          "option_2": "Spain",
+          "option_3": "Colombia",
+          "option_4": "Argentina",
+          "correct_answer": "1",
+          "note": "The painter was born in Coyoacán, Mexico.",
+          "source": "https://www.britannica.com/biography/Frida-Kahlo",
+          "id": "mixed-2026-12-21-3"
+        },
+        {
+          "category": "Medium · Literature",
+          "question": "Who wrote the epic poem Paradise Lost?",
+          "option_1": "Alexander Pope",
+          "option_2": "Edmund Spenser",
+          "option_3": "John Milton",
+          "option_4": "William Blake",
+          "correct_answer": "3",
+          "note": "John Milton first published the poem in 1667.",
+          "source": "https://kids.britannica.com/scholars/article/Paradise-Lost/486052",
+          "id": "mixed-2026-12-21-4"
+        },
+        {
+          "category": "Hard · Geography",
+          "question": "In which country is Mount Kilimanjaro?",
+          "option_1": "Kenya",
+          "option_2": "Tanzania",
+          "option_3": "Uganda",
+          "option_4": "Rwanda",
+          "correct_answer": "2",
+          "note": "Kilimanjaro is in northeastern Tanzania, near the Kenyan border.",
+          "source": "https://www.britannica.com/place/Kilimanjaro",
+          "id": "mixed-2026-12-21-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Which kingdom signed the 1494 Treaty of Tordesillas with Spain?",
+          "option_1": "England",
+          "option_2": "France",
+          "option_3": "Scotland",
+          "option_4": "Portugal",
+          "correct_answer": "4",
+          "note": "Spain and Portugal agreed to a line dividing their claims to newly encountered lands outside Europe.",
+          "source": "https://www.britannica.com/event/Treaty-of-Tordesillas",
+          "id": "mixed-2026-12-21-6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "questions": [
+        {
+          "category": "Easy · Archaeology",
+          "question": "Which country is home to the Inca site of Machu Picchu?",
+          "option_1": "Chile",
+          "option_2": "Bolivia",
+          "option_3": "Peru",
+          "option_4": "Brazil",
+          "correct_answer": "3",
+          "note": "Machu Picchu lies in the Andes of Peru, northwest of Cusco.",
+          "source": "https://www.britannica.com/place/Machu-Picchu",
+          "id": "mixed-2026-12-22-1"
+        },
+        {
+          "category": "Easy · Science",
+          "question": "Diamond is made of which chemical element?",
+          "option_1": "Carbon",
+          "option_2": "Iron",
+          "option_3": "Oxygen",
+          "option_4": "Silicon",
+          "correct_answer": "1",
+          "note": "Diamond is a crystalline form of carbon.",
+          "source": "https://www.britannica.com/science/diamond-gemstone",
+          "id": "mixed-2026-12-22-2"
+        },
+        {
+          "category": "Medium · Civics",
+          "question": "Who was the first president of India?",
+          "option_1": "S. Radhakrishnan",
+          "option_2": "Zakir Husain",
+          "option_3": "V. V. Giri",
+          "option_4": "Rajendra Prasad",
+          "correct_answer": "4",
+          "note": "Rajendra Prasad was the first president of the Republic of India.",
+          "source": "https://www.britannica.com/biography/Rajendra-Prasad",
+          "id": "mixed-2026-12-22-3"
+        },
+        {
+          "category": "Medium · Art",
+          "question": "Who painted Guernica in 1937?",
+          "option_1": "Joan Miró",
+          "option_2": "Pablo Picasso",
+          "option_3": "Salvador Dalí",
+          "option_4": "Diego Rivera",
+          "correct_answer": "2",
+          "note": "Picasso painted Guernica in 1937. It is now at the Reina Sofía museum in Madrid.",
+          "source": "https://www.britannica.com/topic/Guernica-by-Picasso",
+          "id": "mixed-2026-12-22-4"
+        },
+        {
+          "category": "Hard · Inventions",
+          "question": "Which city was the birthplace of printing pioneer Johannes Gutenberg?",
+          "option_1": "Mainz",
+          "option_2": "Augsburg",
+          "option_3": "Cologne",
+          "option_4": "Worms",
+          "correct_answer": "1",
+          "note": "Gutenberg was born in Mainz, now in Germany.",
+          "source": "https://www.britannica.com/biography/Johannes-Gutenberg",
+          "id": "mixed-2026-12-22-5"
+        },
+        {
+          "category": "Hardest · Literature",
+          "question": "In Virgil’s Aeneid, which city does Queen Dido rule?",
+          "option_1": "Sparta",
+          "option_2": "Athens",
+          "option_3": "Carthage",
+          "option_4": "Mycenae",
+          "correct_answer": "3",
+          "note": "Dido is queen of Carthage, where Aeneas arrives after a storm.",
+          "source": "https://www.britannica.com/topic/Aeneid",
+          "id": "mixed-2026-12-22-6"
+        }
+      ]
     }
   ]
 }
