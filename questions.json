@@ -230,6 +230,160 @@
           "id": "mixed-3-6"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "questions": [
+        {
+          "category": "Easy · Animals",
+          "question": "What is the largest living animal?",
+          "option_1": "African elephant",
+          "option_2": "Blue whale",
+          "option_3": "Whale shark",
+          "option_4": "Giant squid",
+          "correct_answer": "2",
+          "note": "The blue whale is the most massive animal known to have lived.",
+          "source": "https://www.britannica.com/animal/blue-whale",
+          "id": "mixed-2026-12-19-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "In which Indian city is the Taj Mahal?",
+          "option_1": "Jaipur",
+          "option_2": "Lucknow",
+          "option_3": "Agra",
+          "option_4": "Delhi",
+          "correct_answer": "3",
+          "note": "The Taj Mahal is in Agra, in Uttar Pradesh.",
+          "source": "https://www.britannica.com/topic/Taj-Mahal",
+          "id": "mixed-2026-12-19-2"
+        },
+        {
+          "category": "Medium · Science",
+          "question": "Who wrote On the Origin of Species?",
+          "option_1": "Charles Darwin",
+          "option_2": "Alfred Russel Wallace",
+          "option_3": "Gregor Mendel",
+          "option_4": "Louis Pasteur",
+          "correct_answer": "1",
+          "note": "Darwin outlined evolution by natural selection in On the Origin of Species.",
+          "source": "https://www.britannica.com/biography/Charles-Darwin",
+          "id": "mixed-2026-12-19-3"
+        },
+        {
+          "category": "Medium · Music",
+          "question": "Who composed the Eroica Symphony?",
+          "option_1": "Johann Sebastian Bach",
+          "option_2": "Joseph Haydn",
+          "option_3": "Wolfgang Amadeus Mozart",
+          "option_4": "Ludwig van Beethoven",
+          "correct_answer": "4",
+          "note": "Eroica is Beethoven’s Third Symphony.",
+          "source": "https://www.britannica.com/biography/Ludwig-van-Beethoven",
+          "id": "mixed-2026-12-19-4"
+        },
+        {
+          "category": "Hard · Chemistry",
+          "question": "Which chemist published a periodic table in 1869?",
+          "option_1": "Lothar Meyer",
+          "option_2": "Dmitri Mendeleev",
+          "option_3": "John Dalton",
+          "option_4": "Henry Moseley",
+          "correct_answer": "2",
+          "note": "Mendeleev presented his periodic table in 1869.",
+          "source": "https://www.britannica.com/science/periodic-table",
+          "id": "mixed-2026-12-19-5"
+        },
+        {
+          "category": "Hardest · Languages",
+          "question": "Which script appears in the middle section of the Rosetta Stone?",
+          "option_1": "Ancient Greek",
+          "option_2": "Coptic script",
+          "option_3": "Demotic script",
+          "option_4": "Egyptian hieroglyphics",
+          "correct_answer": "3",
+          "note": "Egyptian hieroglyphics are on top, Demotic is in the middle, and Ancient Greek is at the bottom.",
+          "source": "https://www.britannica.com/topic/Rosetta-Stone",
+          "id": "mixed-2026-12-19-6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "questions": [
+        {
+          "category": "Easy · Geography",
+          "question": "What is the capital of Egypt?",
+          "option_1": "Alexandria",
+          "option_2": "Luxor",
+          "option_3": "Cairo",
+          "option_4": "Aswan",
+          "correct_answer": "3",
+          "note": "Cairo is the capital and lies on the Nile.",
+          "source": "https://www.britannica.com/place/Egypt",
+          "id": "mixed-2026-12-20-1"
+        },
+        {
+          "category": "Easy · Space",
+          "question": "Which planet is famous for its bright, broad rings?",
+          "option_1": "Venus",
+          "option_2": "Saturn",
+          "option_3": "Earth",
+          "option_4": "Mars",
+          "correct_answer": "2",
+          "note": "Saturn’s prominent rings set it apart in many images of the solar system.",
+          "source": "https://science.nasa.gov/saturn/",
+          "id": "mixed-2026-12-20-2"
+        },
+        {
+          "category": "Medium · Nature",
+          "question": "Off which Australian state does the Great Barrier Reef lie?",
+          "option_1": "New South Wales",
+          "option_2": "South Australia",
+          "option_3": "Western Australia",
+          "option_4": "Queensland",
+          "correct_answer": "4",
+          "note": "The Great Barrier Reef lies off Queensland in northeastern Australia.",
+          "source": "https://www.britannica.com/place/Great-Barrier-Reef",
+          "id": "mixed-2026-12-20-3"
+        },
+        {
+          "category": "Medium · India",
+          "question": "Who commissioned the Taj Mahal?",
+          "option_1": "Shah Jahan",
+          "option_2": "Bahadur Shah",
+          "option_3": "Aurangzeb Alamgir",
+          "option_4": "Akbar the Great",
+          "correct_answer": "1",
+          "note": "Shah Jahan commissioned the mausoleum for Mumtaz Mahal.",
+          "source": "https://www.britannica.com/topic/Taj-Mahal",
+          "id": "mixed-2026-12-20-4"
+        },
+        {
+          "category": "Hard · Exploration",
+          "question": "Which ship carried Charles Darwin on his voyage around the world in the 1830s?",
+          "option_1": "HMS Endeavour",
+          "option_2": "HMS Beagle",
+          "option_3": "HMS Terror",
+          "option_4": "HMS Challenger",
+          "correct_answer": "2",
+          "note": "Darwin sailed around the world aboard HMS Beagle from 1831 to 1836.",
+          "source": "https://www.britannica.com/biography/Charles-Darwin",
+          "id": "mixed-2026-12-20-5"
+        },
+        {
+          "category": "Hardest · Archaeology",
+          "question": "Which ruler does the decree on the Rosetta Stone honor?",
+          "option_1": "Alexander the Great",
+          "option_2": "Cleopatra VII Philopator",
+          "option_3": "Ptolemy V Epiphanes",
+          "option_4": "Ramesses II the Great",
+          "correct_answer": "3",
+          "note": "The inscription records a decree honoring Ptolemy V Epiphanes.",
+          "source": "https://www.britannica.com/topic/Rosetta-Stone",
+          "id": "mixed-2026-12-20-6"
+        }
+      ]
     }
   ]
 }
