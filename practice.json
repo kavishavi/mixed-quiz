@@ -1,0 +1,76 @@
+{
+  "questions": [
+    {
+      "category": "Easy · India",
+      "question": "Which bird is India’s national bird?",
+      "option_1": "Sparrow",
+      "option_2": "Peacock",
+      "option_3": "Parrot",
+      "option_4": "Kingfisher",
+      "correct_answer": "2",
+      "note": "The Embassy of India lists the peacock as India’s national bird.",
+      "source": "https://www.indianembassyzagreb.gov.in/page/national-symbols/",
+      "id": "mixed-4-1"
+    },
+    {
+      "category": "Easy · Space",
+      "question": "What is the third planet from the Sun?",
+      "option_1": "Mars",
+      "option_2": "Venus",
+      "option_3": "Mercury",
+      "option_4": "Earth",
+      "correct_answer": "4",
+      "note": "Earth is the third planet from the Sun.",
+      "source": "https://science.nasa.gov/solar-system/planets/",
+      "id": "mixed-4-2"
+    },
+    {
+      "category": "Medium · Museums",
+      "question": "Which museum displays the Mona Lisa?",
+      "option_1": "Louvre Museum",
+      "option_2": "Uffizi Gallery",
+      "option_3": "Prado Museum",
+      "option_4": "British Museum",
+      "correct_answer": "1",
+      "note": "The Mona Lisa hangs in the Louvre Museum in Paris.",
+      "source": "https://www.britannica.com/topic/Mona-Lisa-painting",
+      "id": "mixed-4-3"
+    },
+    {
+      "category": "Medium · Science",
+      "question": "About how far is the Moon from Earth on average?",
+      "option_1": "84,400 km",
+      "option_2": "184,400 km",
+      "option_3": "384,400 km",
+      "option_4": "784,400 km",
+      "correct_answer": "3",
+      "note": "NASA gives the average distance as 384,400 km.",
+      "source": "https://science.nasa.gov/moon/facts/",
+      "id": "mixed-4-4"
+    },
+    {
+      "category": "Hard · Science",
+      "question": "Who shared the 1903 Nobel Prize in Physics with Marie and Pierre Curie?",
+      "option_1": "Max Planck",
+      "option_2": "Henri Becquerel",
+      "option_3": "Niels Bohr",
+      "option_4": "Albert Einstein",
+      "correct_answer": "2",
+      "note": "The 1903 prize was awarded to Marie Curie, Pierre Curie and Henri Becquerel.",
+      "source": "https://www.britannica.com/biography/Marie-Curie",
+      "id": "mixed-4-5"
+    },
+    {
+      "category": "Hardest · Space",
+      "question": "Which organization did ISRO replace when it was established in 1969?",
+      "option_1": "National Committee for Aeronautics and Space",
+      "option_2": "Indian National Academy for Science and Technology",
+      "option_3": "Indian Council for Scientific and Industrial Research",
+      "option_4": "Indian National Committee for Space Research",
+      "correct_answer": "4",
+      "note": "ISRO was established in August 1969 in place of the Indian National Committee for Space Research (INCOSPAR).",
+      "source": "https://www.isro.gov.in/genesis.html",
+      "id": "mixed-4-6"
+    }
+  ]
+}
