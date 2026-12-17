@@ -9,7 +9,7 @@
   const pad = n => String(n).padStart(2,'0');
   const label = day => new Intl.DateTimeFormat('en', {dateStyle:'medium',timeZone:'UTC'}).format(new Date(day+'T12:00:00Z'));
   const href = day => day ? `?date=${encodeURIComponent(day)}` : './';
-  const hub = 'https://kavishavi.github.io/quizbook/#post-mixed-quiz';
+  const hub = 'https://qwizbook.com/#post-mixed-quiz';
   const prefix = preview ? 'mixed_preview_' : 'mixed_';
   const key = prefix+'set_'+date, statsKey = prefix+'stats', lastKey = prefix+'lastVisitDate';
   const storage = {get(k){try{return JSON.parse(localStorage.getItem(k) || 'null')}catch{return null}},put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
