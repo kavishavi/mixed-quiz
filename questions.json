@@ -538,6 +538,237 @@
           "id": "mixed-2026-12-22-6"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "questions": [
+        {
+          "category": "Easy · Geography",
+          "question": "What is the capital of Japan?",
+          "option_1": "Kyoto",
+          "option_2": "Tokyo",
+          "option_3": "Osaka",
+          "option_4": "Sapporo",
+          "correct_answer": "2",
+          "note": "Tokyo is the capital of Japan.",
+          "source": "https://www.britannica.com/place/Japan",
+          "id": "mixed-2026-12-23-1"
+        },
+        {
+          "category": "Easy · Animals",
+          "question": "How many arms does an octopus have?",
+          "option_1": "Six",
+          "option_2": "Ten",
+          "option_3": "Four",
+          "option_4": "Eight",
+          "correct_answer": "4",
+          "note": "An octopus has eight arms with suckers.",
+          "source": "https://www.britannica.com/animal/octopus-mollusk",
+          "id": "mixed-2026-12-23-2"
+        },
+        {
+          "category": "Medium · Literature",
+          "question": "Who wrote Pride and Prejudice?",
+          "option_1": "Jane Austen",
+          "option_2": "Mary Shelley",
+          "option_3": "George Eliot",
+          "option_4": "Charlotte Brontë",
+          "correct_answer": "1",
+          "note": "Jane Austen's novel was published in 1813.",
+          "source": "https://www.britannica.com/biography/Jane-Austen",
+          "id": "mixed-2026-12-23-3"
+        },
+        {
+          "category": "Medium · Science",
+          "question": "Which effect was singled out in Albert Einstein's Nobel Prize citation?",
+          "option_1": "Doppler effect",
+          "option_2": "Greenhouse effect",
+          "option_3": "Photoelectric effect",
+          "option_4": "Hall effect",
+          "correct_answer": "3",
+          "note": "The Nobel citation singled out Einstein's discovery of the law of the photoelectric effect.",
+          "source": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+          "id": "mixed-2026-12-23-4"
+        },
+        {
+          "category": "Hard · Geography",
+          "question": "In which region of Russia is Lake Baikal?",
+          "option_1": "Caucasus",
+          "option_2": "Siberia",
+          "option_3": "Karelia",
+          "option_4": "Volga region",
+          "correct_answer": "2",
+          "note": "Lake Baikal lies in southern Siberia.",
+          "source": "https://www.britannica.com/place/Lake-Baikal",
+          "id": "mixed-2026-12-23-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Which English king granted Magna Carta at Runnymede in 1215?",
+          "option_1": "Stephen",
+          "option_2": "Henry II",
+          "option_3": "Richard I",
+          "option_4": "John",
+          "correct_answer": "4",
+          "note": "King John accepted the charter under pressure from his barons.",
+          "source": "https://www.britannica.com/topic/Magna-Carta",
+          "id": "mixed-2026-12-23-6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "questions": [
+        {
+          "category": "Easy · Animals",
+          "question": "Which of these birds cannot fly?",
+          "option_1": "Pelican",
+          "option_2": "Puffin",
+          "option_3": "Penguin",
+          "option_4": "Albatross",
+          "correct_answer": "3",
+          "note": "Penguins are flightless marine birds.",
+          "source": "https://www.britannica.com/animal/penguin",
+          "id": "mixed-2026-12-24-1"
+        },
+        {
+          "category": "Easy · Science",
+          "question": "Which gas makes up about one fifth of Earth's atmosphere by volume?",
+          "option_1": "Oxygen",
+          "option_2": "Helium",
+          "option_3": "Argon",
+          "option_4": "Nitrogen",
+          "correct_answer": "1",
+          "note": "Oxygen makes up about 21 percent of the atmosphere by volume.",
+          "source": "https://www.britannica.com/science/oxygen",
+          "id": "mixed-2026-12-24-2"
+        },
+        {
+          "category": "Medium · Architecture",
+          "question": "In which country is the temple complex of Angkor Wat?",
+          "option_1": "Thailand",
+          "option_2": "Indonesia",
+          "option_3": "Vietnam",
+          "option_4": "Cambodia",
+          "correct_answer": "4",
+          "note": "Angkor Wat is near Siem Reap, Cambodia.",
+          "source": "https://www.britannica.com/place/Angkor-Wat",
+          "id": "mixed-2026-12-24-3"
+        },
+        {
+          "category": "Medium · Computing",
+          "question": "Whose proposed Analytical Engine did Ada Lovelace write about?",
+          "option_1": "Alan Turing",
+          "option_2": "Charles Babbage",
+          "option_3": "George Boole",
+          "option_4": "Gottfried Leibniz",
+          "correct_answer": "2",
+          "note": "Lovelace described how Babbage's proposed machine could follow a series of steps to make calculations.",
+          "source": "https://www.britannica.com/biography/Ada-Lovelace",
+          "id": "mixed-2026-12-24-4"
+        },
+        {
+          "category": "Hard · Art",
+          "question": "In which country did Vincent van Gogh paint The Starry Night?",
+          "option_1": "France",
+          "option_2": "Belgium",
+          "option_3": "Portugal",
+          "option_4": "Netherlands",
+          "correct_answer": "1",
+          "note": "Van Gogh painted it in 1889 during his stay at an asylum near Saint-Rémy-de-Provence, France.",
+          "source": "https://www.britannica.com/topic/The-Starry-Night",
+          "id": "mixed-2026-12-24-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Which conflict in the Holy Roman Empire ended with the Peace of Westphalia in 1648?",
+          "option_1": "Seven Years' War",
+          "option_2": "Nine Years' War",
+          "option_3": "Thirty Years' War",
+          "option_4": "War of the Spanish Succession",
+          "correct_answer": "3",
+          "note": "The Westphalian settlement ended the German phase of the Thirty Years' War.",
+          "source": "https://www.britannica.com/event/Peace-of-Westphalia",
+          "id": "mixed-2026-12-24-6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "questions": [
+        {
+          "category": "Easy · Science",
+          "question": "What is the process called when water in a puddle turns into vapor without boiling?",
+          "option_1": "Condensation",
+          "option_2": "Precipitation",
+          "option_3": "Sublimation",
+          "option_4": "Evaporation",
+          "correct_answer": "4",
+          "note": "Evaporation is the change from liquid to gas below the boiling point.",
+          "source": "https://www.britannica.com/science/evaporation",
+          "id": "mixed-2026-12-25-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "Which New Zealand city is the seat of the national government?",
+          "option_1": "Auckland",
+          "option_2": "Wellington",
+          "option_3": "Christchurch",
+          "option_4": "Dunedin",
+          "correct_answer": "2",
+          "note": "Wellington, on the North Island, is New Zealand's capital.",
+          "source": "https://www.britannica.com/place/New-Zealand",
+          "id": "mixed-2026-12-25-2"
+        },
+        {
+          "category": "Medium · Music",
+          "question": "Who composed the violin concertos known as The Four Seasons?",
+          "option_1": "George Frideric Handel",
+          "option_2": "Joseph Haydn",
+          "option_3": "Antonio Vivaldi",
+          "option_4": "Johann Sebastian Bach",
+          "correct_answer": "3",
+          "note": "Vivaldi's Four Seasons is a set of four violin concertos.",
+          "source": "https://www.britannica.com/biography/Antonio-Vivaldi",
+          "id": "mixed-2026-12-25-3"
+        },
+        {
+          "category": "Medium · History",
+          "question": "Which volcano erupted and buried Pompeii in 79 CE?",
+          "option_1": "Mount Vesuvius",
+          "option_2": "Mount Etna",
+          "option_3": "Mount Stromboli",
+          "option_4": "Mount Pelée",
+          "correct_answer": "1",
+          "note": "Pompeii was buried by the 79 CE eruption of Mount Vesuvius.",
+          "source": "https://www.britannica.com/place/Pompeii",
+          "id": "mixed-2026-12-25-4"
+        },
+        {
+          "category": "Hard · Geography",
+          "question": "Which channel separates Madagascar from mainland Africa?",
+          "option_1": "English Channel",
+          "option_2": "Mozambique Channel",
+          "option_3": "Bristol Channel",
+          "option_4": "Pemba Channel",
+          "correct_answer": "2",
+          "note": "The Mozambique Channel lies between Madagascar and the African mainland.",
+          "source": "https://www.britannica.com/place/Madagascar",
+          "id": "mixed-2026-12-25-5"
+        },
+        {
+          "category": "Hardest · Literature",
+          "question": "Who wrote the Japanese classic The Tale of Genji?",
+          "option_1": "Sei Shōnagon",
+          "option_2": "Izumi Shikibu",
+          "option_3": "Ono no Komachi",
+          "option_4": "Murasaki Shikibu",
+          "correct_answer": "4",
+          "note": "Murasaki Shikibu wrote The Tale of Genji at the start of the 11th century.",
+          "source": "https://www.britannica.com/topic/The-Tale-of-Genji",
+          "id": "mixed-2026-12-25-6"
+        }
+      ]
     }
   ]
 }
