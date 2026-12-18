@@ -769,6 +769,160 @@
           "id": "mixed-2026-12-25-6"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "questions": [
+        {
+          "category": "Easy · Animals",
+          "question": "Which is the tallest living land animal?",
+          "option_1": "Elephant",
+          "option_2": "Giraffe",
+          "option_3": "Camel",
+          "option_4": "Ostrich",
+          "correct_answer": "2",
+          "note": "Giraffes are the tallest land animals.",
+          "source": "https://www.britannica.com/animal/giraffe",
+          "id": "mixed-2026-12-26-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "Rome is built along which river?",
+          "option_1": "Arno",
+          "option_2": "Reno",
+          "option_3": "Nera",
+          "option_4": "Tiber",
+          "correct_answer": "4",
+          "note": "Rome lies on the Tiber River in central Italy.",
+          "source": "https://www.britannica.com/place/Rome",
+          "id": "mixed-2026-12-26-2"
+        },
+        {
+          "category": "Medium · Music",
+          "question": "Who composed the Brandenburg Concertos?",
+          "option_1": "Johann Sebastian Bach",
+          "option_2": "Antonio Vivaldi",
+          "option_3": "Wolfgang Amadeus Mozart",
+          "option_4": "Ludwig van Beethoven",
+          "correct_answer": "1",
+          "note": "The Brandenburg Concertos are among Bach's best-known works.",
+          "source": "https://www.britannica.com/biography/Johann-Sebastian-Bach",
+          "id": "mixed-2026-12-26-3"
+        },
+        {
+          "category": "Medium · Architecture",
+          "question": "On which Indonesian island is the Buddhist monument of Borobudur?",
+          "option_1": "Flores",
+          "option_2": "Sumatra",
+          "option_3": "Java",
+          "option_4": "Lombok",
+          "correct_answer": "3",
+          "note": "Borobudur is in central Java, near Yogyakarta.",
+          "source": "https://www.britannica.com/place/Borobudur",
+          "id": "mixed-2026-12-26-4"
+        },
+        {
+          "category": "Hard · Science",
+          "question": "The process of pasteurization is named for which scientist?",
+          "option_1": "Robert Koch",
+          "option_2": "Louis Pasteur",
+          "option_3": "Joseph Lister",
+          "option_4": "Edward Jenner",
+          "correct_answer": "2",
+          "note": "Pasteurization is named after Louis Pasteur, who developed the process.",
+          "source": "https://www.britannica.com/biography/Louis-Pasteur",
+          "id": "mixed-2026-12-26-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Which meeting redrew much of Europe's political map in 1814–15 after Napoleon's defeats?",
+          "option_1": "Congress of Berlin",
+          "option_2": "Peace of Utrecht",
+          "option_3": "Treaty of Paris",
+          "option_4": "Congress of Vienna",
+          "correct_answer": "4",
+          "note": "The Congress of Vienna reorganized Europe after the Napoleonic Wars.",
+          "source": "https://www.britannica.com/event/Congress-of-Vienna",
+          "id": "mixed-2026-12-26-6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "questions": [
+        {
+          "category": "Easy · Animals",
+          "question": "Which leaves make up most of a koala's diet?",
+          "option_1": "Oak",
+          "option_2": "Maple",
+          "option_3": "Eucalyptus",
+          "option_4": "Horse chestnut",
+          "correct_answer": "3",
+          "note": "Koalas feed on the leaves of certain eucalyptus species.",
+          "source": "https://www.britannica.com/animal/koala",
+          "id": "mixed-2026-12-27-1"
+        },
+        {
+          "category": "Easy · Space",
+          "question": "Which is the hottest planet in our solar system?",
+          "option_1": "Venus",
+          "option_2": "Mercury",
+          "option_3": "Mars",
+          "option_4": "Jupiter",
+          "correct_answer": "1",
+          "note": "NASA identifies Venus as the hottest planet in the solar system.",
+          "source": "https://science.nasa.gov/venus/",
+          "id": "mixed-2026-12-27-2"
+        },
+        {
+          "category": "Medium · Art",
+          "question": "Who painted Impression, Sunrise?",
+          "option_1": "Édouard Manet",
+          "option_2": "Edgar Degas",
+          "option_3": "Paul Cézanne",
+          "option_4": "Claude Monet",
+          "correct_answer": "4",
+          "note": "Impression, Sunrise is one of Claude Monet's best-known paintings.",
+          "source": "https://www.britannica.com/biography/Claude-Monet",
+          "id": "mixed-2026-12-27-3"
+        },
+        {
+          "category": "Medium · Geography",
+          "question": "The Suez Canal connects the Mediterranean Sea and which other sea?",
+          "option_1": "Black Sea",
+          "option_2": "Red Sea",
+          "option_3": "Caspian Sea",
+          "option_4": "Arabian Sea",
+          "correct_answer": "2",
+          "note": "The canal crosses Egypt and links the Mediterranean Sea to the Red Sea.",
+          "source": "https://www.britannica.com/place/Suez-Canal",
+          "id": "mixed-2026-12-27-4"
+        },
+        {
+          "category": "Hard · Science",
+          "question": "Which astronomer published De revolutionibus orbium coelestium in 1543?",
+          "option_1": "Nicolaus Copernicus",
+          "option_2": "Galileo Galilei",
+          "option_3": "Johannes Kepler",
+          "option_4": "Tycho Brahe",
+          "correct_answer": "1",
+          "note": "Copernicus presented his Sun-centred model in the book published in 1543.",
+          "source": "https://www.britannica.com/biography/Nicolaus-Copernicus",
+          "id": "mixed-2026-12-27-5"
+        },
+        {
+          "category": "Hardest · Literature",
+          "question": "What is the subtitle of Mary Shelley's Frankenstein?",
+          "option_1": "The Last Man in the World",
+          "option_2": "The Secret of the Workshop",
+          "option_3": "The Modern Prometheus",
+          "option_4": "The Mystery of the Laboratory",
+          "correct_answer": "3",
+          "note": "The novel's full title is Frankenstein; or, The Modern Prometheus.",
+          "source": "https://www.britannica.com/topic/Frankenstein-or-The-Modern-Prometheus",
+          "id": "mixed-2026-12-27-6"
+        }
+      ]
     }
   ]
 }
