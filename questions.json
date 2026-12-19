@@ -923,6 +923,160 @@
           "id": "mixed-2026-12-27-6"
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "questions": [
+        {
+          "category": "Easy · Animals",
+          "question": "Which plant is the giant panda's main food?",
+          "option_1": "Grass",
+          "option_2": "Bamboo",
+          "option_3": "Fruit",
+          "option_4": "Insects",
+          "correct_answer": "2",
+          "note": "Bamboo accounts for most of a giant panda's diet.",
+          "source": "https://www.britannica.com/animal/giant-panda",
+          "id": "mixed-2026-12-28-1"
+        },
+        {
+          "category": "Easy · Sports",
+          "question": "How many players are on the court for each team in standard indoor volleyball?",
+          "option_1": "Four",
+          "option_2": "Five",
+          "option_3": "Two",
+          "option_4": "Six",
+          "correct_answer": "4",
+          "note": "Indoor volleyball has six players per team: three front-row and three back-row.",
+          "source": "https://www.britannica.com/sports/volleyball",
+          "id": "mixed-2026-12-28-2"
+        },
+        {
+          "category": "Medium · Literature",
+          "question": "Who wrote The Little Prince?",
+          "option_1": "Antoine de Saint-Exupéry",
+          "option_2": "Jules Verne",
+          "option_3": "Jean-Marie Gustave Le Clézio",
+          "option_4": "Alexandre Dumas",
+          "correct_answer": "1",
+          "note": "Saint-Exupéry wrote the fable, originally titled Le Petit Prince.",
+          "source": "https://www.britannica.com/topic/The-Little-Prince",
+          "id": "mixed-2026-12-28-3"
+        },
+        {
+          "category": "Medium · Geography",
+          "question": "Which river flows through Prague?",
+          "option_1": "Elbe",
+          "option_2": "Oder",
+          "option_3": "Vltava",
+          "option_4": "Vistula",
+          "correct_answer": "3",
+          "note": "Prague stands on the banks of the Vltava.",
+          "source": "https://www.britannica.com/place/Prague",
+          "id": "mixed-2026-12-28-4"
+        },
+        {
+          "category": "Hard · Science",
+          "question": "Which Indian scientist studied both radio waves and how plants respond to their surroundings?",
+          "option_1": "Satyendra Nath Bose",
+          "option_2": "Jagadish Chandra Bose",
+          "option_3": "Meghnad Saha",
+          "option_4": "Homi J. Bhabha",
+          "correct_answer": "2",
+          "note": "Jagadish Chandra Bose worked on radio waves and plant physiology.",
+          "source": "https://www.britannica.com/biography/Jagadish-Chandra-Bose",
+          "id": "mixed-2026-12-28-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "In which year did Haiti declare independence from France after the Haitian Revolution?",
+          "option_1": "1791",
+          "option_2": "1798",
+          "option_3": "1815",
+          "option_4": "1804",
+          "correct_answer": "4",
+          "note": "Haiti declared independence in 1804 after the revolution that began in 1791.",
+          "source": "https://www.britannica.com/event/Haitian-Revolution",
+          "id": "mixed-2026-12-28-6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "questions": [
+        {
+          "category": "Easy · Science",
+          "question": "Which of these is a noble gas?",
+          "option_1": "Hydrogen",
+          "option_2": "Oxygen",
+          "option_3": "Helium",
+          "option_4": "Nitrogen",
+          "correct_answer": "3",
+          "note": "Helium is a noble gas. The other gases listed do not belong to that group.",
+          "source": "https://www.britannica.com/science/helium-chemical-element",
+          "id": "mixed-2026-12-29-1"
+        },
+        {
+          "category": "Easy · Animals",
+          "question": "Which of these mammals lays eggs?",
+          "option_1": "Platypus",
+          "option_2": "Koala",
+          "option_3": "Wombat",
+          "option_4": "Otter",
+          "correct_answer": "1",
+          "note": "The platypus is a monotreme, a member of a group of egg-laying mammals.",
+          "source": "https://www.britannica.com/animal/platypus",
+          "id": "mixed-2026-12-29-2"
+        },
+        {
+          "category": "Medium · Art",
+          "question": "Which painting method uses many tiny dots of colour rather than continuous strokes?",
+          "option_1": "Fresco",
+          "option_2": "Impasto",
+          "option_3": "Wash painting",
+          "option_4": "Pointillism",
+          "correct_answer": "4",
+          "note": "In pointillism, the tiny dots of colour combine visually when seen from a distance.",
+          "source": "https://www.britannica.com/art/Pointillism",
+          "id": "mixed-2026-12-29-3"
+        },
+        {
+          "category": "Medium · Music",
+          "question": "Who composed the ballet The Rite of Spring?",
+          "option_1": "Sergei Prokofiev",
+          "option_2": "Igor Stravinsky",
+          "option_3": "Claude Debussy",
+          "option_4": "Maurice Ravel",
+          "correct_answer": "2",
+          "note": "The Rite of Spring is a ballet by Igor Stravinsky.",
+          "source": "https://www.britannica.com/biography/Igor-Stravinsky",
+          "id": "mixed-2026-12-29-4"
+        },
+        {
+          "category": "Hard · Architecture",
+          "question": "In which country is the fortified medieval city of Carcassonne?",
+          "option_1": "France",
+          "option_2": "Germany",
+          "option_3": "Austria",
+          "option_4": "Portugal",
+          "correct_answer": "1",
+          "note": "Carcassonne is in France. It is known for its walled medieval citadel.",
+          "source": "https://www.britannica.com/topic/Carcassonne",
+          "id": "mixed-2026-12-29-5"
+        },
+        {
+          "category": "Hardest · Exploration",
+          "question": "In which year did Roald Amundsen's expedition reach the South Pole?",
+          "option_1": "1907",
+          "option_2": "1909",
+          "option_3": "1911",
+          "option_4": "1914",
+          "correct_answer": "3",
+          "note": "Amundsen reached the South Pole in 1911, ahead of Robert Falcon Scott's party.",
+          "source": "https://www.britannica.com/biography/Roald-Amundsen",
+          "id": "mixed-2026-12-29-6"
+        }
+      ]
     }
   ]
 }
