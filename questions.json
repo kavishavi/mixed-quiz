@@ -1077,6 +1077,160 @@
           "id": "mixed-2026-12-29-6"
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "questions": [
+        {
+          "category": "Easy · Animals",
+          "question": "Which big cat reaches the highest running speed in short bursts?",
+          "option_1": "Jaguar",
+          "option_2": "Cheetah",
+          "option_3": "Leopard",
+          "option_4": "Snow leopard",
+          "correct_answer": "2",
+          "note": "Cheetahs are exceptionally fast over short distances.",
+          "source": "https://www.britannica.com/animal/cheetah-mammal",
+          "id": "mixed-2026-12-30-1"
+        },
+        {
+          "category": "Easy · Science",
+          "question": "What everyday substance is the mineral halite?",
+          "option_1": "Chalk",
+          "option_2": "Quartz crystal",
+          "option_3": "Gypsum",
+          "option_4": "Rock salt",
+          "correct_answer": "4",
+          "note": "Halite is naturally occurring sodium chloride, also known as rock salt.",
+          "source": "https://www.britannica.com/topic/halite",
+          "id": "mixed-2026-12-30-2"
+        },
+        {
+          "category": "Medium · Literature",
+          "question": "Who wrote the political fable Animal Farm?",
+          "option_1": "George Orwell",
+          "option_2": "Anthony Burgess",
+          "option_3": "Aldous Leonard Huxley",
+          "option_4": "William Golding",
+          "correct_answer": "1",
+          "note": "George Orwell wrote Animal Farm, first published in 1945.",
+          "source": "https://www.britannica.com/biography/George-Orwell",
+          "id": "mixed-2026-12-30-3"
+        },
+        {
+          "category": "Medium · Geography",
+          "question": "Uluru is in which Australian state or territory?",
+          "option_1": "Australian Capital Territory",
+          "option_2": "South Australia",
+          "option_3": "Northern Territory",
+          "option_4": "New South Wales",
+          "correct_answer": "3",
+          "note": "Uluru is in Australia's Northern Territory.",
+          "source": "https://www.britannica.com/place/Uluru-Ayers-Rock",
+          "id": "mixed-2026-12-30-4"
+        },
+        {
+          "category": "Hard · Music",
+          "question": "Who composed the ballet The Nutcracker?",
+          "option_1": "Nikolai Rimsky-Korsakov",
+          "option_2": "Pyotr Tchaikovsky",
+          "option_3": "Igor Stravinsky",
+          "option_4": "Sergei Prokofiev",
+          "correct_answer": "2",
+          "note": "The Nutcracker was Tchaikovsky's last ballet; it was first performed in 1892.",
+          "source": "https://www.britannica.com/topic/The-Nutcracker",
+          "id": "mixed-2026-12-30-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Napoleon was defeated at Waterloo in which year?",
+          "option_1": "1805",
+          "option_2": "1812",
+          "option_3": "1821",
+          "option_4": "1815",
+          "correct_answer": "4",
+          "note": "The battle took place on June 18, 1815.",
+          "source": "https://www.britannica.com/event/Battle-of-Waterloo",
+          "id": "mixed-2026-12-30-6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "questions": [
+        {
+          "category": "Easy · Animals",
+          "question": "Which bird can grow to more than two metres tall and cannot fly?",
+          "option_1": "Great auk",
+          "option_2": "Kiwi",
+          "option_3": "Ostrich",
+          "option_4": "Flightless steamer duck",
+          "correct_answer": "3",
+          "note": "The ostrich is the largest living bird.",
+          "source": "https://www.britannica.com/animal/ostrich",
+          "id": "mixed-2026-12-31-1"
+        },
+        {
+          "category": "Easy · Science",
+          "question": "Which antibiotic did Alexander Fleming discover in 1928?",
+          "option_1": "Penicillin",
+          "option_2": "Ampicillin",
+          "option_3": "Gentamicin",
+          "option_4": "Vancomycin",
+          "correct_answer": "1",
+          "note": "Fleming's 1928 discovery of penicillin helped start the antibiotic era.",
+          "source": "https://www.britannica.com/biography/Alexander-Fleming",
+          "id": "mixed-2026-12-31-2"
+        },
+        {
+          "category": "Medium · History",
+          "question": "Who wrote Letter from Birmingham Jail?",
+          "option_1": "Frederick Douglass",
+          "option_2": "James Baldwin",
+          "option_3": "W. E. B. Du Bois",
+          "option_4": "Martin Luther King Jr.",
+          "correct_answer": "4",
+          "note": "King wrote the letter in April 1963 while jailed in Birmingham, Alabama.",
+          "source": "https://www.britannica.com/topic/Letter-from-Birmingham-Jail",
+          "id": "mixed-2026-12-31-3"
+        },
+        {
+          "category": "Medium · Geography",
+          "question": "Which is the longest river in France?",
+          "option_1": "Dordogne",
+          "option_2": "Loire",
+          "option_3": "Garonne",
+          "option_4": "Charente",
+          "correct_answer": "2",
+          "note": "The Loire rises in the Massif Central and flows to the Atlantic.",
+          "source": "https://www.britannica.com/place/Loire-River",
+          "id": "mixed-2026-12-31-4"
+        },
+        {
+          "category": "Hard · Archaeology",
+          "question": "At which Maya site in Mexico is the pyramid known as El Castillo?",
+          "option_1": "Chichén Itzá",
+          "option_2": "Palenque",
+          "option_3": "Uxmal",
+          "option_4": "Calakmul",
+          "correct_answer": "1",
+          "note": "El Castillo rises above the main plaza at Chichén Itzá.",
+          "source": "https://www.britannica.com/topic/Chichen-Itza",
+          "id": "mixed-2026-12-31-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Which military government came to an end during Japan's Meiji Restoration?",
+          "option_1": "Kamakura shogunate",
+          "option_2": "Ashikaga shogunate",
+          "option_3": "Tokugawa shogunate",
+          "option_4": "Toyotomi regency",
+          "correct_answer": "3",
+          "note": "The 1868 Meiji Restoration ended Tokugawa rule and restored imperial rule.",
+          "source": "https://www.britannica.com/event/Meiji-Restoration",
+          "id": "mixed-2026-12-31-6"
+        }
+      ]
     }
   ]
 }
