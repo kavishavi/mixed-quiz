@@ -1231,6 +1231,160 @@
           "id": "mixed-2026-12-31-6"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "questions": [
+        {
+          "category": "Easy · Calendar",
+          "question": "January takes its name from which Roman god?",
+          "option_1": "Mercury",
+          "option_2": "Janus",
+          "option_3": "Neptune",
+          "option_4": "Mars",
+          "correct_answer": "2",
+          "note": "The Romans associated Janus with beginnings, a fitting namesake for January.",
+          "source": "https://kids.britannica.com/scholars/article/Why-Does-the-New-Year-Start-on-January-1/649841",
+          "id": "mixed-2027-01-01-1"
+        },
+        {
+          "category": "Easy · Animals",
+          "question": "In which animal does the male carry developing eggs in a brood pouch?",
+          "option_1": "Hermit crab",
+          "option_2": "Sea turtle",
+          "option_3": "Manta ray",
+          "option_4": "Seahorse",
+          "correct_answer": "4",
+          "note": "A female seahorse transfers her eggs to the male's pouch, where they develop until hatching.",
+          "source": "https://kids.britannica.com/scholars/article/seahorse/66440",
+          "id": "mixed-2027-01-01-2"
+        },
+        {
+          "category": "Medium · Music",
+          "question": "Who composed the piano piece Clair de lune?",
+          "option_1": "Claude Debussy",
+          "option_2": "Franz Liszt",
+          "option_3": "Erik Satie",
+          "option_4": "Camille Saint-Saëns",
+          "correct_answer": "1",
+          "note": "Clair de lune means moonlight. Debussy wrote the piece for solo piano.",
+          "source": "https://kids.britannica.com/students/article/Claude-Debussy/273942",
+          "id": "mixed-2027-01-01-3"
+        },
+        {
+          "category": "Medium · Geography",
+          "question": "Which city is the seat of government of the Netherlands?",
+          "option_1": "Amsterdam",
+          "option_2": "Den Helder",
+          "option_3": "The Hague",
+          "option_4": "Bergen op Zoom",
+          "correct_answer": "3",
+          "note": "The Dutch government is based in The Hague, although Amsterdam is the official capital.",
+          "source": "https://kids.britannica.com/scholars/article/The-Hague/38786",
+          "id": "mixed-2027-01-01-4"
+        },
+        {
+          "category": "Hard · Archaeology",
+          "question": "Which people founded the medieval city of Great Zimbabwe?",
+          "option_1": "The Maasai",
+          "option_2": "The Shona",
+          "option_3": "The Kikuyu",
+          "option_4": "The Yoruba",
+          "correct_answer": "2",
+          "note": "Great Zimbabwe was founded by the Shona in the 11th century and became a major trading centre.",
+          "source": "https://whc.unesco.org/en/list/364/",
+          "id": "mixed-2027-01-01-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Which island did China cede to Britain in the 1842 Treaty of Nanjing?",
+          "option_1": "Hainan Island",
+          "option_2": "Lantau Island",
+          "option_3": "Taiwan",
+          "option_4": "Hong Kong Island",
+          "correct_answer": "4",
+          "note": "Britain acquired Hong Kong Island under the treaty that ended the First Opium War.",
+          "source": "https://kids.britannica.com/scholars/article/handover-of-Hong-Kong/635732",
+          "id": "mixed-2027-01-01-6"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "questions": [
+        {
+          "category": "Easy · Biology",
+          "question": "What substance in red blood cells binds to oxygen?",
+          "option_1": "Keratin",
+          "option_2": "Collagen",
+          "option_3": "Hemoglobin",
+          "option_4": "Immunoglobulin",
+          "correct_answer": "3",
+          "note": "Hemoglobin contains iron and picks up oxygen as red blood cells pass through the lungs.",
+          "source": "https://kids.britannica.com/students/article/blood/273256",
+          "id": "mixed-2027-01-02-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "Which country's national flag is shaped like two stacked pennants?",
+          "option_1": "Nepal",
+          "option_2": "Sri Lanka",
+          "option_3": "China",
+          "option_4": "Bangladesh",
+          "correct_answer": "1",
+          "note": "Nepal's flag consists of two joined triangular shapes.",
+          "source": "https://theworld.org/stories/2015/06/03/funny-shape-nepals-flag",
+          "id": "mixed-2027-01-02-2"
+        },
+        {
+          "category": "Medium · Art",
+          "question": "Who painted Liberty Leading the People in 1830?",
+          "option_1": "Édouard Manet",
+          "option_2": "Jean-Auguste-Dominique Ingres",
+          "option_3": "Théodore Géricault",
+          "option_4": "Eugène Delacroix",
+          "correct_answer": "4",
+          "note": "Delacroix's 1830 painting is in the Louvre in Paris.",
+          "source": "https://kids.britannica.com/scholars/assembly/view/180456",
+          "id": "mixed-2027-01-02-3"
+        },
+        {
+          "category": "Medium · Literature",
+          "question": "Which Franz Kafka novel about a man caught in the legal system was published after his death in 1925?",
+          "option_1": "The Castle",
+          "option_2": "The Trial",
+          "option_3": "Amerika",
+          "option_4": "The Metamorphosis",
+          "correct_answer": "2",
+          "note": "Originally titled Der Prozess, The Trial first appeared in 1925, after Kafka's death.",
+          "source": "https://kids.britannica.com/scholars/article/The-Trial/486958",
+          "id": "mixed-2027-01-02-4"
+        },
+        {
+          "category": "Hard · Architecture",
+          "question": "In which city did Mansa Musa build the Djinguereber Mosque?",
+          "option_1": "Timbuktu",
+          "option_2": "Gao",
+          "option_3": "Djenné",
+          "option_4": "Agadez",
+          "correct_answer": "1",
+          "note": "Mansa Musa built the Great Mosque of Djinguereber in Timbuktu after his pilgrimage to Mecca.",
+          "source": "https://kids.britannica.com/scholars/article/Timbuktu/72506",
+          "id": "mixed-2027-01-02-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Who kept the Spanish throne after the 1713 treaties of Utrecht?",
+          "option_1": "James II",
+          "option_2": "Louis XIV",
+          "option_3": "Philip V",
+          "option_4": "Victor Amadeus II",
+          "correct_answer": "3",
+          "note": "Philip V, a grandson of Louis XIV, stayed on as king of Spain after the War of the Spanish Succession.",
+          "source": "https://kids.britannica.com/students/article/War-of-the-Spanish-Succession/603306",
+          "id": "mixed-2027-01-02-6"
+        }
+      ]
     }
   ]
 }
