@@ -1385,6 +1385,160 @@
           "id": "mixed-2027-01-02-6"
         }
       ]
+    },
+    {
+      "date": "2027-01-03",
+      "questions": [
+        {
+          "category": "Easy · Biology",
+          "question": "Which is the largest living penguin species?",
+          "option_1": "Southern rockhopper penguin",
+          "option_2": "Adélie penguin",
+          "option_3": "Emperor penguin",
+          "option_4": "Gentoo penguin",
+          "correct_answer": "3",
+          "note": "The emperor penguin is the largest member of the penguin order.",
+          "source": "https://kids.britannica.com/scholars/article/emperor-penguin/544955",
+          "id": "mixed-2027-01-03-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "Which city is the capital of Canada?",
+          "option_1": "Ottawa",
+          "option_2": "Québec City",
+          "option_3": "Thunder Bay",
+          "option_4": "Saint John",
+          "correct_answer": "1",
+          "note": "Ottawa is Canada's capital. It is in southeastern Ontario, on the Ottawa River.",
+          "source": "https://kids.britannica.com/students/article/Ottawa/276226",
+          "id": "mixed-2027-01-03-2"
+        },
+        {
+          "category": "Medium · Art",
+          "question": "Which Japanese artist made the print commonly called The Great Wave?",
+          "option_1": "Utagawa Hiroshige",
+          "option_2": "Kitagawa Utamaro",
+          "option_3": "Utagawa Toyokuni III",
+          "option_4": "Katsushika Hokusai",
+          "correct_answer": "4",
+          "note": "The print is part of Hokusai's Thirty-six Views of Mount Fuji series.",
+          "source": "https://www.metmuseum.org/art/collection/search/45434",
+          "id": "mixed-2027-01-03-3"
+        },
+        {
+          "category": "Medium · Literature",
+          "question": "Who wrote the autobiographical comic Persepolis: The Story of a Childhood?",
+          "option_1": "Alison Bechdel",
+          "option_2": "Marjane Satrapi",
+          "option_3": "Posy Simmonds",
+          "option_4": "Aline Kominsky-Crumb",
+          "correct_answer": "2",
+          "note": "Satrapi's first major comic depicts her childhood in Iran.",
+          "source": "https://www.encyclopedia.com/arts/culture-magazines/persepolis-story-childhood",
+          "id": "mixed-2027-01-03-4"
+        },
+        {
+          "category": "Hard · Astronomy",
+          "question": "Who predicted in the early 1700s that a comet would return in 1758?",
+          "option_1": "Edmond Halley",
+          "option_2": "Christiaan Huygens",
+          "option_3": "Galileo",
+          "option_4": "Johannes Kepler",
+          "correct_answer": "1",
+          "note": "Halley worked out that several earlier sightings were of the same comet and predicted its return in 1758.",
+          "source": "https://kids.britannica.com/scholars/article/Halleys-Comet/38944",
+          "id": "mixed-2027-01-03-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Which Byzantine emperor lost to the Seljuqs at Manzikert in 1071?",
+          "option_1": "Basil II",
+          "option_2": "Constantine IX Monomachos",
+          "option_3": "Romanus IV Diogenes",
+          "option_4": "Alexios I Komnenos",
+          "correct_answer": "3",
+          "note": "Seljuq forces under Alp-Arslan defeated the Byzantines under Romanus IV Diogenes.",
+          "source": "https://kids.britannica.com/scholars/article/Battle-of-Manzikert/50679",
+          "id": "mixed-2027-01-03-6"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "questions": [
+        {
+          "category": "Easy · Chemistry",
+          "question": "Which of these metals is liquid at 20°C?",
+          "option_1": "Silver",
+          "option_2": "Nickel",
+          "option_3": "Copper",
+          "option_4": "Mercury",
+          "correct_answer": "4",
+          "note": "Mercury is a liquid at ordinary room temperature. The other three are solid at 20°C.",
+          "source": "https://kids.britannica.com/students/article/mercury/275800",
+          "id": "mixed-2027-01-04-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "Which river flows through Budapest?",
+          "option_1": "Rhine",
+          "option_2": "Danube",
+          "option_3": "Thames",
+          "option_4": "Seine",
+          "correct_answer": "2",
+          "note": "Several bridges span the Danube in Budapest.",
+          "source": "https://kids.britannica.com/students/article/Danube-River/273914",
+          "id": "mixed-2027-01-04-2"
+        },
+        {
+          "category": "Medium · Music",
+          "question": "Who composed Rhapsody in Blue?",
+          "option_1": "George Gershwin",
+          "option_2": "Leonard Bernstein",
+          "option_3": "Duke Ellington",
+          "option_4": "Aaron Copland",
+          "correct_answer": "1",
+          "note": "George Gershwin's Rhapsody in Blue premiered in 1924 and blends jazz rhythms with classical music.",
+          "source": "https://kids.britannica.com/scholars/article/Rhapsody-in-Blue/627673",
+          "id": "mixed-2027-01-04-3"
+        },
+        {
+          "category": "Medium · Art",
+          "question": "What stone was used to carve the Venus de Milo?",
+          "option_1": "Limestone",
+          "option_2": "Alabaster",
+          "option_3": "Marble",
+          "option_4": "Sandstone",
+          "correct_answer": "3",
+          "note": "The Venus de Milo is a marble statue in the Louvre.",
+          "source": "https://kids.britannica.com/students/assembly/view/100399",
+          "id": "mixed-2027-01-04-4"
+        },
+        {
+          "category": "Hard · Chemistry",
+          "question": "Who identified the structure of vitamin B12 in the 1950s?",
+          "option_1": "Linus Pauling",
+          "option_2": "Dorothy Crowfoot Hodgkin",
+          "option_3": "Rosalind Franklin",
+          "option_4": "John Kendrew",
+          "correct_answer": "2",
+          "note": "Hodgkin identified the structure of vitamin B12 in 1956 and won the 1964 Nobel Prize in Chemistry.",
+          "source": "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/",
+          "id": "mixed-2027-01-04-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Which war between Sweden and Russia ended with the 1721 Treaty of Nystad?",
+          "option_1": "Crimean War",
+          "option_2": "Thirty Years' War",
+          "option_3": "War of the Polish Succession",
+          "option_4": "Great Northern War",
+          "correct_answer": "4",
+          "note": "The Treaty of Nystad ended the Great Northern War between Sweden and Russia.",
+          "source": "https://kids.britannica.com/scholars/article/Second-Northern-War/56264",
+          "id": "mixed-2027-01-04-6"
+        }
+      ]
     }
   ]
 }
