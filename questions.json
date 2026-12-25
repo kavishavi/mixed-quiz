@@ -1539,6 +1539,160 @@
           "id": "mixed-2027-01-04-6"
         }
       ]
+    },
+    {
+      "date": "2027-01-05",
+      "questions": [
+        {
+          "category": "Easy · Biology",
+          "question": "Which is the largest living species of reptile?",
+          "option_1": "Komodo dragon",
+          "option_2": "Tuatara",
+          "option_3": "Saltwater crocodile",
+          "option_4": "Narrow-snouted crocodile",
+          "correct_answer": "3",
+          "note": "The saltwater crocodile, also called the estuarine crocodile, is the largest living reptile.",
+          "source": "https://kids.britannica.com/scholars/article/estuarine-crocodile/634695",
+          "id": "mixed-2027-01-05-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "Which East African country has Nairobi as its capital?",
+          "option_1": "Kenya",
+          "option_2": "Ethiopia",
+          "option_3": "Tanzania",
+          "option_4": "Rwanda",
+          "correct_answer": "1",
+          "note": "Nairobi is Kenya's capital and lies in the country's south-central highlands.",
+          "source": "https://kids.britannica.com/scholars/article/Nairobi/54693",
+          "id": "mixed-2027-01-05-2"
+        },
+        {
+          "category": "Medium · Architecture",
+          "question": "Who designed the Guggenheim Museum Bilbao?",
+          "option_1": "Renzo Piano",
+          "option_2": "Norman Foster",
+          "option_3": "Zaha Hadid",
+          "option_4": "Frank Gehry",
+          "correct_answer": "4",
+          "note": "Frank Gehry designed the museum building in Bilbao, Spain.",
+          "source": "https://www.guggenheim-bilbao.eus/en/the-building",
+          "id": "mixed-2027-01-05-3"
+        },
+        {
+          "category": "Medium · Literature",
+          "question": "Who wrote the novel Things Fall Apart, first published in 1958?",
+          "option_1": "Wole Soyinka",
+          "option_2": "Chinua Achebe",
+          "option_3": "Ngũgĩ wa Thiong’o",
+          "option_4": "Chimamanda Ngozi Adichie",
+          "correct_answer": "2",
+          "note": "Chinua Achebe's novel was first published by Heinemann in 1958.",
+          "source": "https://web.nypl.org/research/research-catalog/bib/hb990068496690203941",
+          "id": "mixed-2027-01-05-4"
+        },
+        {
+          "category": "Hard · Botany",
+          "question": "Which parts of the crocus flower are dried to make the red strands of saffron?",
+          "option_1": "Red stigmas",
+          "option_2": "Petal tissue",
+          "option_3": "Sepals",
+          "option_4": "Pollen-bearing parts of stamens",
+          "correct_answer": "1",
+          "note": "Saffron threads are the dried red stigmas of the saffron crocus.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3249922/",
+          "id": "mixed-2027-01-05-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "How many prince-electors did the Golden Bull of 1356 recognise for choosing the ruler of the Holy Roman Empire?",
+          "option_1": "Four",
+          "option_2": "Six",
+          "option_3": "Seven",
+          "option_4": "Ten",
+          "correct_answer": "3",
+          "note": "Emperor Charles IV's Golden Bull put the choice of the ruler in the hands of seven electors and set out a majority rule.",
+          "source": "https://kids.britannica.com/scholars/article/Golden-Bull-of-Emperor-Charles-IV/37230",
+          "id": "mixed-2027-01-05-6"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "questions": [
+        {
+          "category": "Easy · Chemistry",
+          "question": "Which element has the symbol Na?",
+          "option_1": "Neon",
+          "option_2": "Nitrogen",
+          "option_3": "Nickel",
+          "option_4": "Sodium",
+          "correct_answer": "4",
+          "note": "Na is the chemical symbol for sodium, which has atomic number 11.",
+          "source": "https://periodic-table.rsc.org/element/11/sodium",
+          "id": "mixed-2027-01-06-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "In which country is the Cape of Good Hope?",
+          "option_1": "Namibia",
+          "option_2": "South Africa",
+          "option_3": "Mozambique",
+          "option_4": "Angola",
+          "correct_answer": "2",
+          "note": "The Cape of Good Hope is a rocky point on South Africa's Cape Peninsula.",
+          "source": "https://kids.britannica.com/students/article/Cape-of-Good-Hope/273503",
+          "id": "mixed-2027-01-06-2"
+        },
+        {
+          "category": "Medium · Music",
+          "question": "Who composed Maple Leaf Rag?",
+          "option_1": "Scott Joplin",
+          "option_2": "James Scott",
+          "option_3": "Joseph Lamb",
+          "option_4": "Jelly Roll Morton",
+          "correct_answer": "1",
+          "note": "The Library of Congress lists Scott Joplin as the composer of this 1899 rag.",
+          "source": "https://www.loc.gov/item/2023864250/",
+          "id": "mixed-2027-01-06-3"
+        },
+        {
+          "category": "Medium · Literature",
+          "question": "What kind of landscape surrounds the house called Wuthering Heights in Emily Brontë's novel?",
+          "option_1": "A coastal marsh",
+          "option_2": "A wooded valley",
+          "option_3": "Open moorland",
+          "option_4": "A river floodplain",
+          "correct_answer": "3",
+          "note": "The house is set in bleak moorland, a landscape that shapes the story.",
+          "source": "https://www.britishlibrary.cn/en/works/emily-bronte-s-wuthering-heights/",
+          "id": "mixed-2027-01-06-4"
+        },
+        {
+          "category": "Hard · Spaceflight",
+          "question": "Which spacecraft flew past Mars in 1965 and sent back the first close-up images of the planet?",
+          "option_1": "Rosetta",
+          "option_2": "Mariner 4",
+          "option_3": "Mars 2",
+          "option_4": "Mariner 9",
+          "correct_answer": "2",
+          "note": "Mariner 4 flew past Mars in July 1965 and took close-up images of its surface.",
+          "source": "https://www.jpl.nasa.gov/missions/mariner-4/",
+          "id": "mixed-2027-01-06-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Who was instructed to negotiate the 1840 Treaty of Waitangi for the British Crown?",
+          "option_1": "James Busby",
+          "option_2": "Henry Williams",
+          "option_3": "Edward Gibbon Wakefield",
+          "option_4": "William Hobson",
+          "correct_answer": "4",
+          "note": "Captain William Hobson negotiated for the British Crown and was among those who signed at Waitangi on 6 February 1840.",
+          "source": "https://waitangitribunal.govt.nz/en/about/the-treaty/about-the-treaty",
+          "id": "mixed-2027-01-06-6"
+        }
+      ]
     }
   ]
 }
