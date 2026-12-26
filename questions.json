@@ -1693,6 +1693,160 @@
           "id": "mixed-2027-01-06-6"
         }
       ]
+    },
+    {
+      "date": "2027-01-07",
+      "questions": [
+        {
+          "category": "Easy · Biology",
+          "question": "What is the largest organ of the human body?",
+          "option_1": "Liver",
+          "option_2": "Lungs",
+          "option_3": "Skin",
+          "option_4": "Large intestine",
+          "correct_answer": "3",
+          "note": "The skin is the body's largest organ.",
+          "source": "https://en.wikipedia.org/wiki/Human_skin",
+          "id": "mixed-2027-01-07-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "Which is the largest hot desert in the world?",
+          "option_1": "Sahara Desert",
+          "option_2": "Arabian Desert",
+          "option_3": "Kalahari Desert",
+          "option_4": "Gobi Desert",
+          "correct_answer": "1",
+          "note": "The Sahara, across North Africa, is the world's largest hot desert.",
+          "source": "https://en.wikipedia.org/wiki/Sahara",
+          "id": "mixed-2027-01-07-2"
+        },
+        {
+          "category": "Medium · Art",
+          "question": "Who painted The Persistence of Memory, the 1931 work known for its soft, melting clocks?",
+          "option_1": "René Magritte",
+          "option_2": "Joan Miró",
+          "option_3": "Max Ernst",
+          "option_4": "Salvador Dalí",
+          "correct_answer": "4",
+          "note": "Salvador Dalí painted The Persistence of Memory in 1931. It is in the Museum of Modern Art in New York.",
+          "source": "https://www.moma.org/collection/works/79018",
+          "id": "mixed-2027-01-07-3"
+        },
+        {
+          "category": "Medium · Music",
+          "question": "Who composed the opera The Magic Flute?",
+          "option_1": "Haydn",
+          "option_2": "Mozart",
+          "option_3": "Salieri",
+          "option_4": "Gluck",
+          "correct_answer": "2",
+          "note": "Mozart wrote The Magic Flute to a libretto by Emanuel Schikaneder. It premiered in 1791.",
+          "source": "https://en.wikipedia.org/wiki/The_Magic_Flute",
+          "id": "mixed-2027-01-07-4"
+        },
+        {
+          "category": "Hard · Science",
+          "question": "Who received the 1935 Nobel Prize in Physics for discovering the neutron?",
+          "option_1": "James Chadwick",
+          "option_2": "Ernest Rutherford",
+          "option_3": "J. J. Thomson",
+          "option_4": "Niels Bohr",
+          "correct_answer": "1",
+          "note": "The 1935 physics prize went to James Chadwick for the discovery of the neutron.",
+          "source": "https://www.nobelprize.org/prizes/physics/1935/summary/",
+          "id": "mixed-2027-01-07-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Which agreement of 843 divided the Carolingian Empire among the three surviving sons of Louis the Pious?",
+          "option_1": "Treaty of Meerssen",
+          "option_2": "Treaty of Ribemont",
+          "option_3": "Treaty of Verdun",
+          "option_4": "Treaty of Prüm",
+          "correct_answer": "3",
+          "note": "The Treaty of Verdun split the empire into West Francia, Middle Francia and East Francia.",
+          "source": "https://en.wikipedia.org/wiki/Treaty_of_Verdun",
+          "id": "mixed-2027-01-07-6"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "questions": [
+        {
+          "category": "Easy · Sport",
+          "question": "How many interlocking rings make up the Olympic symbol?",
+          "option_1": "Four",
+          "option_2": "Six",
+          "option_3": "Seven",
+          "option_4": "Five",
+          "correct_answer": "4",
+          "note": "The Olympic symbol has five interlocking rings.",
+          "source": "https://en.wikipedia.org/wiki/Olympic_symbols",
+          "id": "mixed-2027-01-08-1"
+        },
+        {
+          "category": "Easy · Space",
+          "question": "Which planet is often called the Red Planet?",
+          "option_1": "Venus",
+          "option_2": "Mars",
+          "option_3": "Mercury",
+          "option_4": "Neptune",
+          "correct_answer": "2",
+          "note": "Iron minerals in the Martian soil rust, which gives the surface its reddish look.",
+          "source": "https://science.nasa.gov/mars/facts/",
+          "id": "mixed-2027-01-08-2"
+        },
+        {
+          "category": "Medium · Literature",
+          "question": "Who wrote the novel One Hundred Years of Solitude?",
+          "option_1": "Gabriel García Márquez",
+          "option_2": "Alejo Carpentier",
+          "option_3": "Carlos Fuentes",
+          "option_4": "Julio Cortázar",
+          "correct_answer": "1",
+          "note": "The Colombian author Gabriel García Márquez published the novel in 1967.",
+          "source": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude",
+          "id": "mixed-2027-01-08-3"
+        },
+        {
+          "category": "Medium · Geography",
+          "question": "Which strait separates Spain from Morocco?",
+          "option_1": "Strait of Messina",
+          "option_2": "Strait of Dover",
+          "option_3": "Strait of Gibraltar",
+          "option_4": "Strait of Hormuz",
+          "correct_answer": "3",
+          "note": "The Strait of Gibraltar links the Atlantic with the Mediterranean and separates Europe from Africa.",
+          "source": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar",
+          "id": "mixed-2027-01-08-4"
+        },
+        {
+          "category": "Hard · Mathematics",
+          "question": "In 2014, who became the first woman to win the Fields Medal?",
+          "option_1": "Karen Uhlenbeck",
+          "option_2": "Maryam Mirzakhani",
+          "option_3": "Maryna Viazovska",
+          "option_4": "Sun-Yung Alice Chang",
+          "correct_answer": "2",
+          "note": "Maryam Mirzakhani, born in Iran, won for her work on Riemann surfaces and their moduli spaces.",
+          "source": "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+          "id": "mixed-2027-01-08-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "The 1555 Peace of Augsburg let rulers in the Holy Roman Empire choose between Catholicism and which other confession?",
+          "option_1": "Calvinism",
+          "option_2": "Anglicanism",
+          "option_3": "Anabaptism",
+          "option_4": "Lutheranism",
+          "correct_answer": "4",
+          "note": "The settlement recognised Catholicism and Lutheranism. Calvinism was not allowed until later.",
+          "source": "https://en.wikipedia.org/wiki/Peace_of_Augsburg",
+          "id": "mixed-2027-01-08-6"
+        }
+      ]
     }
   ]
 }
