@@ -1847,6 +1847,160 @@
           "id": "mixed-2027-01-08-6"
         }
       ]
+    },
+    {
+      "date": "2027-01-09",
+      "questions": [
+        {
+          "category": "Easy · Biology",
+          "question": "How many legs does an adult insect have?",
+          "option_1": "Eight",
+          "option_2": "Four",
+          "option_3": "Six",
+          "option_4": "Twelve",
+          "correct_answer": "3",
+          "note": "Adult insects have three pairs of jointed legs.",
+          "source": "https://en.wikipedia.org/wiki/Insect",
+          "id": "mixed-2027-01-09-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "Which mountain has the highest summit above sea level?",
+          "option_1": "Mount Everest",
+          "option_2": "K2",
+          "option_3": "Kangchenjunga",
+          "option_4": "Nanga Parbat",
+          "correct_answer": "1",
+          "note": "Everest, in the Himalayas, is the highest mountain above sea level.",
+          "source": "https://en.wikipedia.org/wiki/Mount_Everest",
+          "id": "mixed-2027-01-09-2"
+        },
+        {
+          "category": "Medium · Literature",
+          "question": "Who wrote Don Quixote?",
+          "option_1": "Lope de Vega",
+          "option_2": "Francisco de Quevedo",
+          "option_3": "Calderón de la Barca",
+          "option_4": "Miguel de Cervantes",
+          "correct_answer": "4",
+          "note": "Cervantes published the novel in two parts, in 1605 and 1615.",
+          "source": "https://en.wikipedia.org/wiki/Don_Quixote",
+          "id": "mixed-2027-01-09-3"
+        },
+        {
+          "category": "Medium · Science",
+          "question": "Which gas do green plants take in during photosynthesis?",
+          "option_1": "Oxygen",
+          "option_2": "Carbon dioxide",
+          "option_3": "Nitrogen",
+          "option_4": "Hydrogen",
+          "correct_answer": "2",
+          "note": "Photosynthesis uses carbon dioxide and water, and releases oxygen.",
+          "source": "https://en.wikipedia.org/wiki/Photosynthesis",
+          "id": "mixed-2027-01-09-4"
+        },
+        {
+          "category": "Hard · Art",
+          "question": "Who created the sculpture known as The Thinker?",
+          "option_1": "Auguste Rodin",
+          "option_2": "Camille Claudel",
+          "option_3": "Aristide Maillol",
+          "option_4": "Constantin Brâncuși",
+          "correct_answer": "1",
+          "note": "The Thinker is a sculpture by the French artist Auguste Rodin.",
+          "source": "https://en.wikipedia.org/wiki/The_Thinker",
+          "id": "mixed-2027-01-09-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "In which year did Constantinople fall to the Ottomans?",
+          "option_1": "1492",
+          "option_2": "1402",
+          "option_3": "1453",
+          "option_4": "1517",
+          "correct_answer": "3",
+          "note": "Ottoman forces under Mehmed II took the city in 1453.",
+          "source": "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+          "id": "mixed-2027-01-09-6"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "questions": [
+        {
+          "category": "Easy · Games",
+          "question": "How many squares are on a standard chessboard's playing grid?",
+          "option_1": "81",
+          "option_2": "100",
+          "option_3": "49",
+          "option_4": "64",
+          "correct_answer": "4",
+          "note": "A chessboard is an eight by eight grid, which makes 64 squares.",
+          "source": "https://en.wikipedia.org/wiki/Chessboard",
+          "id": "mixed-2027-01-10-1"
+        },
+        {
+          "category": "Easy · Space",
+          "question": "What is the name of the galaxy that contains our Solar System?",
+          "option_1": "Andromeda",
+          "option_2": "Milky Way",
+          "option_3": "Triangulum",
+          "option_4": "Large Magellanic Cloud",
+          "correct_answer": "2",
+          "note": "The Solar System lies within the Milky Way.",
+          "source": "https://en.wikipedia.org/wiki/Milky_Way",
+          "id": "mixed-2027-01-10-2"
+        },
+        {
+          "category": "Medium · Music",
+          "question": "Who composed The Blue Danube waltz?",
+          "option_1": "Johann Strauss II",
+          "option_2": "Josef Lanner",
+          "option_3": "Franz Lehár",
+          "option_4": "Johann Strauss I",
+          "correct_answer": "1",
+          "note": "Johann Strauss II composed The Blue Danube in 1866.",
+          "source": "https://en.wikipedia.org/wiki/The_Blue_Danube",
+          "id": "mixed-2027-01-10-3"
+        },
+        {
+          "category": "Medium · Geography",
+          "question": "In which country is the city of Marrakesh?",
+          "option_1": "Tunisia",
+          "option_2": "Algeria",
+          "option_3": "Morocco",
+          "option_4": "United Arab Emirates",
+          "correct_answer": "3",
+          "note": "Marrakesh is one of the four imperial cities of Morocco.",
+          "source": "https://en.wikipedia.org/wiki/Marrakesh",
+          "id": "mixed-2027-01-10-4"
+        },
+        {
+          "category": "Hard · Science",
+          "question": "Who formulated the three laws of planetary motion that describe elliptical orbits?",
+          "option_1": "Tycho Brahe",
+          "option_2": "Johannes Kepler",
+          "option_3": "Galileo Galilei",
+          "option_4": "Christiaan Huygens",
+          "correct_answer": "2",
+          "note": "Kepler published the laws in the early seventeenth century, using Tycho Brahe's observations.",
+          "source": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+          "id": "mixed-2027-01-10-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Which battle of 1526 gave Babur control of the Delhi Sultanate?",
+          "option_1": "Battle of Khanwa",
+          "option_2": "Battle of Chausa",
+          "option_3": "Second Battle of Panipat",
+          "option_4": "First Battle of Panipat",
+          "correct_answer": "4",
+          "note": "Babur defeated Ibrahim Lodi at Panipat in 1526, beginning Mughal rule.",
+          "source": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+          "id": "mixed-2027-01-10-6"
+        }
+      ]
     }
   ]
 }
