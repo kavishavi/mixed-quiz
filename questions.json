@@ -2001,6 +2001,160 @@
           "id": "mixed-2027-01-10-6"
         }
       ]
+    },
+    {
+      "date": "2027-01-11",
+      "questions": [
+        {
+          "category": "Easy · Biology",
+          "question": "What is the young, aquatic stage of a frog called?",
+          "option_1": "Caterpillar",
+          "option_2": "Cygnet",
+          "option_3": "Tadpole",
+          "option_4": "Joey",
+          "correct_answer": "3",
+          "note": "Frogs hatch as tadpoles, which live in water and later change into adults.",
+          "source": "https://en.wikipedia.org/wiki/Tadpole",
+          "id": "mixed-2027-01-11-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "What is the largest island in the world that is not a continent?",
+          "option_1": "Greenland",
+          "option_2": "Sumatra",
+          "option_3": "Borneo",
+          "option_4": "Java",
+          "correct_answer": "1",
+          "note": "Greenland is the largest island; Australia is counted as a continent.",
+          "source": "https://en.wikipedia.org/wiki/Greenland",
+          "id": "mixed-2027-01-11-2"
+        },
+        {
+          "category": "Medium · Literature",
+          "question": "Which poet is traditionally credited with composing the Odyssey?",
+          "option_1": "Hesiod",
+          "option_2": "Virgil",
+          "option_3": "Sappho",
+          "option_4": "Homer",
+          "correct_answer": "4",
+          "note": "The ancient Greek epic is traditionally attributed to Homer.",
+          "source": "https://en.wikipedia.org/wiki/Odyssey",
+          "id": "mixed-2027-01-11-3"
+        },
+        {
+          "category": "Medium · Science",
+          "question": "Which instrument measures atmospheric pressure?",
+          "option_1": "Thermometer",
+          "option_2": "Barometer",
+          "option_3": "Hygrometer",
+          "option_4": "Rain gauge",
+          "correct_answer": "2",
+          "note": "A barometer measures air pressure and helps forecast weather.",
+          "source": "https://en.wikipedia.org/wiki/Barometer",
+          "id": "mixed-2027-01-11-4"
+        },
+        {
+          "category": "Hard · Art",
+          "question": "Who painted The Night Watch?",
+          "option_1": "Rembrandt",
+          "option_2": "Vermeer",
+          "option_3": "Frans Hals",
+          "option_4": "Peter Paul Rubens",
+          "correct_answer": "1",
+          "note": "Rembrandt finished the group portrait in 1642.",
+          "source": "https://en.wikipedia.org/wiki/The_Night_Watch",
+          "id": "mixed-2027-01-11-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "In which year did the Berlin Wall fall?",
+          "option_1": "1987",
+          "option_2": "1991",
+          "option_3": "1989",
+          "option_4": "1985",
+          "correct_answer": "3",
+          "note": "The wall was opened on 9 November 1989.",
+          "source": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+          "id": "mixed-2027-01-11-6"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "questions": [
+        {
+          "category": "Easy · Sport",
+          "question": "How many players from one team are on the pitch at the start of a football (soccer) match?",
+          "option_1": "9",
+          "option_2": "10",
+          "option_3": "12",
+          "option_4": "11",
+          "correct_answer": "4",
+          "note": "Each side plays with up to eleven players, one of them the goalkeeper.",
+          "source": "https://en.wikipedia.org/wiki/Association_football",
+          "id": "mixed-2027-01-12-1"
+        },
+        {
+          "category": "Easy · Space",
+          "question": "Who was the first human to travel into space?",
+          "option_1": "Alan Shepard",
+          "option_2": "Yuri Gagarin",
+          "option_3": "John Glenn",
+          "option_4": "Neil Armstrong",
+          "correct_answer": "2",
+          "note": "Yuri Gagarin orbited Earth on 12 April 1961.",
+          "source": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+          "id": "mixed-2027-01-12-2"
+        },
+        {
+          "category": "Medium · Music",
+          "question": "Who composed the opera Carmen?",
+          "option_1": "Georges Bizet",
+          "option_2": "Jules Massenet",
+          "option_3": "Léo Delibes",
+          "option_4": "Jacques Offenbach",
+          "correct_answer": "1",
+          "note": "Bizet's Carmen was first performed in Paris in 1875.",
+          "source": "https://en.wikipedia.org/wiki/Carmen",
+          "id": "mixed-2027-01-12-3"
+        },
+        {
+          "category": "Medium · Geography",
+          "question": "What is the capital city of Norway?",
+          "option_1": "Bergen",
+          "option_2": "Trondheim",
+          "option_3": "Oslo",
+          "option_4": "Stavanger",
+          "correct_answer": "3",
+          "note": "Oslo is Norway's capital and largest city.",
+          "source": "https://en.wikipedia.org/wiki/Oslo",
+          "id": "mixed-2027-01-12-4"
+        },
+        {
+          "category": "Hard · Science",
+          "question": "Who discovered X-rays in 1895?",
+          "option_1": "Henri Becquerel",
+          "option_2": "Wilhelm Röntgen",
+          "option_3": "Joseph John Thomson",
+          "option_4": "Heinrich Hertz",
+          "correct_answer": "2",
+          "note": "Röntgen's discovery won him the first Nobel Prize in Physics in 1901.",
+          "source": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+          "id": "mixed-2027-01-12-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Who declared himself the First Emperor of a unified China in 221 BCE?",
+          "option_1": "Han Gaozu",
+          "option_2": "Han Wudi",
+          "option_3": "Sui Wendi",
+          "option_4": "Qin Shi Huang",
+          "correct_answer": "4",
+          "note": "Qin Shi Huang unified the warring states in 221 BCE.",
+          "source": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+          "id": "mixed-2027-01-12-6"
+        }
+      ]
     }
   ]
 }
