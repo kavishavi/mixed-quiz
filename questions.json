@@ -2155,6 +2155,160 @@
           "id": "mixed-2027-01-12-6"
         }
       ]
+    },
+    {
+      "date": "2027-01-13",
+      "questions": [
+        {
+          "category": "Easy · Biology",
+          "question": "Which insect is kept by people to produce honey?",
+          "option_1": "Paper wasp",
+          "option_2": "Carpenter ant",
+          "option_3": "Honey bee",
+          "option_4": "Grasshopper",
+          "correct_answer": "3",
+          "note": "Honey bees live in colonies and make honey from nectar.",
+          "source": "https://en.wikipedia.org/wiki/Bee",
+          "id": "mixed-2027-01-13-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "On which continent does the Amazon River flow?",
+          "option_1": "South America",
+          "option_2": "Africa",
+          "option_3": "Asia",
+          "option_4": "North America",
+          "correct_answer": "1",
+          "note": "The Amazon crosses northern South America to the Atlantic.",
+          "source": "https://en.wikipedia.org/wiki/Amazon_River",
+          "id": "mixed-2027-01-13-2"
+        },
+        {
+          "category": "Medium · Art",
+          "question": "Who painted The Scream?",
+          "option_1": "Gustav Klimt",
+          "option_2": "Egon Schiele",
+          "option_3": "James McNeill Whistler",
+          "option_4": "Edvard Munch",
+          "correct_answer": "4",
+          "note": "The Norwegian artist Edvard Munch made The Scream in 1893.",
+          "source": "https://en.wikipedia.org/wiki/The_Scream",
+          "id": "mixed-2027-01-13-3"
+        },
+        {
+          "category": "Medium · Literature",
+          "question": "In which country is Shakespeare's Hamlet set?",
+          "option_1": "Norway",
+          "option_2": "Denmark",
+          "option_3": "Scotland",
+          "option_4": "The Netherlands",
+          "correct_answer": "2",
+          "note": "The play is set in Elsinore and other parts of Denmark.",
+          "source": "https://en.wikipedia.org/wiki/Hamlet",
+          "id": "mixed-2027-01-13-4"
+        },
+        {
+          "category": "Hard · Science",
+          "question": "Which instrument is used to measure temperature?",
+          "option_1": "Thermometer",
+          "option_2": "Barometer",
+          "option_3": "Ammeter",
+          "option_4": "Speedometer",
+          "correct_answer": "1",
+          "note": "A thermometer measures temperature or a temperature gradient.",
+          "source": "https://en.wikipedia.org/wiki/Thermometer",
+          "id": "mixed-2027-01-13-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "Who founded the Maurya Empire in ancient India?",
+          "option_1": "Bindusara",
+          "option_2": "Ashoka",
+          "option_3": "Chandragupta Maurya",
+          "option_4": "Pushyamitra Shunga",
+          "correct_answer": "3",
+          "note": "Chandragupta Maurya founded the empire around 320 BCE.",
+          "source": "https://en.wikipedia.org/wiki/Maurya_Empire",
+          "id": "mixed-2027-01-13-6"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "questions": [
+        {
+          "category": "Easy · Space",
+          "question": "Who was the first person to walk on the Moon?",
+          "option_1": "Edwin Buzz Aldrin",
+          "option_2": "Michael Collins",
+          "option_3": "Alan Shepard",
+          "option_4": "Neil Armstrong",
+          "correct_answer": "4",
+          "note": "Neil Armstrong stepped onto the Moon during Apollo 11 in July 1969.",
+          "source": "https://en.wikipedia.org/wiki/Apollo_11",
+          "id": "mixed-2027-01-14-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "What is the capital city of Portugal?",
+          "option_1": "Porto",
+          "option_2": "Lisbon",
+          "option_3": "Coimbra",
+          "option_4": "Braga",
+          "correct_answer": "2",
+          "note": "Lisbon is Portugal's capital and most populous city.",
+          "source": "https://en.wikipedia.org/wiki/Lisbon",
+          "id": "mixed-2027-01-14-2"
+        },
+        {
+          "category": "Medium · Sport",
+          "question": "How long is a cricket pitch between the two sets of stumps?",
+          "option_1": "22 yards",
+          "option_2": "18 yards",
+          "option_3": "20 yards",
+          "option_4": "24 yards",
+          "correct_answer": "1",
+          "note": "The pitch at the centre of the field is 22 yards long.",
+          "source": "https://en.wikipedia.org/wiki/Cricket",
+          "id": "mixed-2027-01-14-3"
+        },
+        {
+          "category": "Medium · Technology",
+          "question": "Which inventor received the first US patent for the telephone in 1876?",
+          "option_1": "Thomas Edison",
+          "option_2": "Guglielmo Marconi",
+          "option_3": "Alexander Graham Bell",
+          "option_4": "Nikola Tesla",
+          "correct_answer": "3",
+          "note": "Bell received the telephone patent in 1876.",
+          "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+          "id": "mixed-2027-01-14-4"
+        },
+        {
+          "category": "Hard · Space",
+          "question": "What is the name of Saturn's largest moon?",
+          "option_1": "Iapetus",
+          "option_2": "Titan",
+          "option_3": "Europa",
+          "option_4": "Ganymede",
+          "correct_answer": "2",
+          "note": "Titan is Saturn's largest moon and the second largest in the Solar System.",
+          "source": "https://en.wikipedia.org/wiki/Saturn",
+          "id": "mixed-2027-01-14-5"
+        },
+        {
+          "category": "Hardest · History",
+          "question": "In which year was the Battle of Hastings fought?",
+          "option_1": "1016",
+          "option_2": "1086",
+          "option_3": "1215",
+          "option_4": "1066",
+          "correct_answer": "4",
+          "note": "William of Normandy defeated King Harold II on 14 October 1066.",
+          "source": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+          "id": "mixed-2027-01-14-6"
+        }
+      ]
     }
   ]
 }
