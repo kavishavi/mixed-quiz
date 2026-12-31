@@ -2309,6 +2309,160 @@
           "id": "mixed-2027-01-14-6"
         }
       ]
+    },
+    {
+      "date": "2027-01-15",
+      "questions": [
+        {
+          "category": "Easy · Birds",
+          "question": "Which of these birds is well known for copying human speech?",
+          "option_1": "Dove",
+          "option_2": "Swan",
+          "option_3": "Parrot",
+          "option_4": "Owl",
+          "correct_answer": "3",
+          "note": "Many parrots can imitate human speech and other sounds.",
+          "source": "https://en.wikipedia.org/wiki/Parrot",
+          "id": "mixed-2027-01-15-1"
+        },
+        {
+          "category": "Easy · Geography",
+          "question": "Which European country is often described as shaped like a boot?",
+          "option_1": "Italy",
+          "option_2": "Greece",
+          "option_3": "France",
+          "option_4": "Portugal",
+          "correct_answer": "1",
+          "note": "The long Italian peninsula is often compared to a boot.",
+          "source": "https://en.wikipedia.org/wiki/Italian_Peninsula",
+          "id": "mixed-2027-01-15-2"
+        },
+        {
+          "category": "Medium · Science",
+          "question": "Which instrument is used to record the ground shaking caused by earthquakes?",
+          "option_1": "Anemometer",
+          "option_2": "Hygrometer",
+          "option_3": "Altimeter",
+          "option_4": "Seismometer",
+          "correct_answer": "4",
+          "note": "A seismometer detects and records ground motion.",
+          "source": "https://en.wikipedia.org/wiki/Seismometer",
+          "id": "mixed-2027-01-15-3"
+        },
+        {
+          "category": "Medium · History",
+          "question": "In which year did India’s Constitution come into force, making India a republic?",
+          "option_1": "1947",
+          "option_2": "1950",
+          "option_3": "1949",
+          "option_4": "1952",
+          "correct_answer": "2",
+          "note": "The Constitution came into effect on 26 January 1950.",
+          "source": "https://en.wikipedia.org/wiki/Republic_Day_(India)",
+          "id": "mixed-2027-01-15-4"
+        },
+        {
+          "category": "Hard · Literature",
+          "question": "Who wrote the novel Beloved, published in 1987?",
+          "option_1": "Toni Morrison",
+          "option_2": "Alice Walker",
+          "option_3": "Maya Angelou",
+          "option_4": "Zora Neale Hurston",
+          "correct_answer": "1",
+          "note": "Beloved is a 1987 novel by the American writer Toni Morrison.",
+          "source": "https://en.wikipedia.org/wiki/Beloved_(novel)",
+          "id": "mixed-2027-01-15-5"
+        },
+        {
+          "category": "Hardest · Music",
+          "question": "Which Finnish composer wrote the tone poem Finlandia?",
+          "option_1": "Edvard Grieg",
+          "option_2": "Carl Nielsen",
+          "option_3": "Jean Sibelius",
+          "option_4": "Bedřich Smetana",
+          "correct_answer": "3",
+          "note": "Finlandia is a tone poem by Jean Sibelius.",
+          "source": "https://en.wikipedia.org/wiki/Finlandia",
+          "id": "mixed-2027-01-15-6"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "questions": [
+        {
+          "category": "Easy · Measurement",
+          "question": "At what Celsius temperature does pure water freeze at standard pressure?",
+          "option_1": "10 °C",
+          "option_2": "32 °C",
+          "option_3": "100 °C",
+          "option_4": "0 °C",
+          "correct_answer": "4",
+          "note": "Water freezes at about 0 °C at standard atmospheric pressure.",
+          "source": "https://en.wikipedia.org/wiki/Celsius",
+          "id": "mixed-2027-01-16-1"
+        },
+        {
+          "category": "Easy · Sport",
+          "question": "Which sport is played by hitting a shuttlecock across a net?",
+          "option_1": "Squash",
+          "option_2": "Badminton",
+          "option_3": "Pickleball",
+          "option_4": "Table tennis",
+          "correct_answer": "2",
+          "note": "Badminton players use rackets to hit a shuttlecock over a net.",
+          "source": "https://en.wikipedia.org/wiki/Badminton",
+          "id": "mixed-2027-01-16-2"
+        },
+        {
+          "category": "Medium · Cities",
+          "question": "Which major river flows through the city of Baghdad?",
+          "option_1": "Tigris",
+          "option_2": "Euphrates",
+          "option_3": "Jordan",
+          "option_4": "Nile",
+          "correct_answer": "1",
+          "note": "Baghdad stands on the Tigris River.",
+          "source": "https://en.wikipedia.org/wiki/Baghdad",
+          "id": "mixed-2027-01-16-3"
+        },
+        {
+          "category": "Medium · Art",
+          "question": "Who painted Girl with a Pearl Earring?",
+          "option_1": "Frans Hals",
+          "option_2": "Jan Steen",
+          "option_3": "Johannes Vermeer",
+          "option_4": "Pieter de Hooch",
+          "correct_answer": "3",
+          "note": "The painting is by the Dutch artist Johannes Vermeer.",
+          "source": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+          "id": "mixed-2027-01-16-4"
+        },
+        {
+          "category": "Hard · Ancient history",
+          "question": "Which Babylonian king is associated with a famous law code carved on a tall stone stele?",
+          "option_1": "Sargon",
+          "option_2": "Hammurabi",
+          "option_3": "Nebuchadnezzar",
+          "option_4": "Ashurbanipal",
+          "correct_answer": "2",
+          "note": "The Code of Hammurabi was composed during his reign.",
+          "source": "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+          "id": "mixed-2027-01-16-5"
+        },
+        {
+          "category": "Hardest · Physics",
+          "question": "Which physicist is credited with discovering the electron in 1897?",
+          "option_1": "Ernest Rutherford",
+          "option_2": "Niels Bohr",
+          "option_3": "Robert Millikan",
+          "option_4": "J. J. Thomson",
+          "correct_answer": "4",
+          "note": "J. J. Thomson’s cathode ray experiments identified the electron.",
+          "source": "https://en.wikipedia.org/wiki/J._J._Thomson",
+          "id": "mixed-2027-01-16-6"
+        }
+      ]
     }
   ]
 }
