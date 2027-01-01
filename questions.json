@@ -2463,6 +2463,160 @@
           "id": "mixed-2027-01-16-6"
         }
       ]
+    },
+    {
+      "date": "2027-01-17",
+      "questions": [
+        {
+          "category": "Easy · Animals",
+          "question": "Which animal is often called the “ship of the desert”?",
+          "option_1": "Donkey",
+          "option_2": "Elephant",
+          "option_3": "Camel",
+          "option_4": "Buffalo",
+          "correct_answer": "3",
+          "note": "Camels are well suited to carrying people and loads across deserts.",
+          "source": "https://en.wikipedia.org/wiki/Camel",
+          "id": "mixed-2027-01-17-1"
+        },
+        {
+          "category": "Easy · Landmarks",
+          "question": "The famous pyramids of Giza stand in which country?",
+          "option_1": "Egypt",
+          "option_2": "Sudan",
+          "option_3": "Jordan",
+          "option_4": "Iraq",
+          "correct_answer": "1",
+          "note": "The Giza pyramid complex is near Cairo, Egypt.",
+          "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+          "id": "mixed-2027-01-17-2"
+        },
+        {
+          "category": "Medium · Human body",
+          "question": "Which organ pumps blood around the human body?",
+          "option_1": "Liver",
+          "option_2": "Kidney",
+          "option_3": "Lung",
+          "option_4": "Heart",
+          "correct_answer": "4",
+          "note": "The heart is the muscular pump of the circulatory system.",
+          "source": "https://en.wikipedia.org/wiki/Heart",
+          "id": "mixed-2027-01-17-3"
+        },
+        {
+          "category": "Medium · Exploration",
+          "question": "Whose travels through Asia are described in a famous book known in English as The Travels?",
+          "option_1": "Vasco da Gama",
+          "option_2": "Marco Polo",
+          "option_3": "Ibn Battuta",
+          "option_4": "Christopher Columbus",
+          "correct_answer": "2",
+          "note": "The book describes the Venetian Marco Polo’s journeys.",
+          "source": "https://en.wikipedia.org/wiki/Marco_Polo",
+          "id": "mixed-2027-01-17-4"
+        },
+        {
+          "category": "Hard · Literature",
+          "question": "Who wrote the novella The Old Man and the Sea?",
+          "option_1": "Ernest Hemingway",
+          "option_2": "John Steinbeck",
+          "option_3": "William Faulkner",
+          "option_4": "Jack London",
+          "correct_answer": "1",
+          "note": "Ernest Hemingway published it in 1952.",
+          "source": "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Sea",
+          "id": "mixed-2027-01-17-5"
+        },
+        {
+          "category": "Hardest · Art",
+          "question": "Which Spanish artist painted Las Meninas?",
+          "option_1": "Francisco Goya",
+          "option_2": "El Greco",
+          "option_3": "Diego Velázquez",
+          "option_4": "Bartolomé Murillo",
+          "correct_answer": "3",
+          "note": "Velázquez painted Las Meninas in 1656.",
+          "source": "https://en.wikipedia.org/wiki/Las_Meninas",
+          "id": "mixed-2027-01-17-6"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "questions": [
+        {
+          "category": "Easy · Calendar",
+          "question": "How many days are there in a leap year?",
+          "option_1": "365",
+          "option_2": "364",
+          "option_3": "360",
+          "option_4": "366",
+          "correct_answer": "4",
+          "note": "A leap year adds one day to the usual 365.",
+          "source": "https://en.wikipedia.org/wiki/Leap_year",
+          "id": "mixed-2027-01-18-1"
+        },
+        {
+          "category": "Easy · Sport",
+          "question": "In which of these sports do players normally hit a puck?",
+          "option_1": "Curling",
+          "option_2": "Ice hockey",
+          "option_3": "Polo",
+          "option_4": "Lacrosse",
+          "correct_answer": "2",
+          "note": "Ice hockey is played with sticks and a puck.",
+          "source": "https://en.wikipedia.org/wiki/Ice_hockey",
+          "id": "mixed-2027-01-18-2"
+        },
+        {
+          "category": "Medium · Geography",
+          "question": "Which mountain range forms a natural border between France and Spain?",
+          "option_1": "Pyrenees",
+          "option_2": "Alps",
+          "option_3": "Jura",
+          "option_4": "Tatras",
+          "correct_answer": "1",
+          "note": "The Pyrenees stretch between the two countries.",
+          "source": "https://en.wikipedia.org/wiki/Pyrenees",
+          "id": "mixed-2027-01-18-3"
+        },
+        {
+          "category": "Medium · Health",
+          "question": "Which vitamin can human skin make when exposed to sunlight?",
+          "option_1": "Vitamin A",
+          "option_2": "Vitamin C",
+          "option_3": "Vitamin D",
+          "option_4": "Vitamin K",
+          "correct_answer": "3",
+          "note": "Ultraviolet light lets the skin produce vitamin D.",
+          "source": "https://en.wikipedia.org/wiki/Vitamin_D",
+          "id": "mixed-2027-01-18-4"
+        },
+        {
+          "category": "Hard · History",
+          "question": "In which year was the Bastille stormed during the French Revolution?",
+          "option_1": "1776",
+          "option_2": "1789",
+          "option_3": "1799",
+          "option_4": "1815",
+          "correct_answer": "2",
+          "note": "The storming took place on 14 July 1789.",
+          "source": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille",
+          "id": "mixed-2027-01-18-5"
+        },
+        {
+          "category": "Hardest · Physics",
+          "question": "Which physicist introduced the uncertainty principle in 1927?",
+          "option_1": "Wolfgang Ernst Pauli",
+          "option_2": "Max Born",
+          "option_3": "Paul Dirac",
+          "option_4": "Werner Heisenberg",
+          "correct_answer": "4",
+          "note": "Werner Heisenberg introduced the principle in quantum mechanics.",
+          "source": "https://en.wikipedia.org/wiki/Uncertainty_principle",
+          "id": "mixed-2027-01-18-6"
+        }
+      ]
     }
   ]
 }
